@@ -5,13 +5,14 @@
 ### Jessica Borja
 
 <div align="center">
- <P>jborjac1@est.ups.edu.ec <br>
-[Perfil-Git](https://github.com/JBorja96)
+ <P>jborjac1@est.ups.edu.ec<br>
+</div>
+[Perfil-Git](https://github.com/JBorja96)<br>
+<div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jessy.jpeg"
      alt="Foto_Jessy_Borja"
      width="200" height="250" />
 </div>
-
 ***
 ### Jhon Granda
 ### jgrandaf2@est.ups.edu.ec
