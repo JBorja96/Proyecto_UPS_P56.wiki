@@ -6,11 +6,15 @@
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jessy.jpeg"
      alt="Foto_Jessy_Borja"
      width="200" height="250" />
+[JBorja96](https://github.com/JBorja96)
 ### Jhon Granda
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jhon.jpeg"
      alt="Foto_Jhon Granda"
      width="200" height="250" />
+[JhonGranda22](https://github.com/JhonGranda22)
 ### Jonathan Adriano
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jonathan.jpeg"
      alt="Foto_Jonathan_Adriano"
      width="200" height="250" />
+[jonathan2405](https://github.com/jonathan2405)
+
