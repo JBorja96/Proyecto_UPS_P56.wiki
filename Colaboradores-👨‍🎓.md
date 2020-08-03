@@ -10,12 +10,15 @@
      width="200" height="250" />
 ***
 ### Jhon Granda
+### jgrandaf2@est.ups.edu.ec
+### [Perfil-Git](https://github.com/JhonGranda22)
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jhon.jpeg"
      alt="Foto_Jhon Granda"
      width="200" height="250" />
-[JhonGranda22](https://github.com/JhonGranda22)
+
 ***
 ### Jonathan Adriano
+### jadrianop@est.ups.edu.ec
 ### [Perfil-Git](https://github.com/jonathan2405)
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jonathan.jpeg"
      alt="Foto_Jonathan_Adriano"
