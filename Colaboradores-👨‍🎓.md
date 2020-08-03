@@ -13,6 +13,7 @@
      alt="Foto_Jessy_Borja"
      width="200" height="250" />
 </div>
+
 ***
 ### Jhon Granda
 ### jgrandaf2@est.ups.edu.ec
@@ -25,7 +26,10 @@
 
 ***
 ### Jonathan Adriano
-### jadrianop@est.ups.edu.ec
+<div align="center">
+ <P>jadrianop@est.ups.edu.ec</P>
+</div>
+
 ### [Perfil-Git](https://github.com/jonathan2405)
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jonathan.jpeg"
