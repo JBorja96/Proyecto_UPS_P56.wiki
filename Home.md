@@ -1,5 +1,7 @@
 ***
-# Bienvenidos al Proyecto sobre el desarrollo de una aplicación que acceda a una base de datos multidimensional
+# Bienvenidos al Proyecto de 5to Semestre
 ***
-## Objetivos
+## Introducción
+La pagina web tiene acceso a la base de datos sobre el comercio con entrega a domicilio de España.
+La Web es accesible desde cualquier navegador por Internet y tiene información referente a los indicadores que maneja el sistema y gráficas básicas de los reportes.
 ***
