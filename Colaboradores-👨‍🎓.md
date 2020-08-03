@@ -7,7 +7,7 @@
 <div align="center">
  <P>jborjac1@est.ups.edu.ec<br>
 </div>
-[Perfil-Git](https://github.com/JBorja96)<br>
+### [Perfil-Git](https://github.com/JBorja96)</br>
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jessy.jpeg"
      alt="Foto_Jessy_Borja"
