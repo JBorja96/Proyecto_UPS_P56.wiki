@@ -3,9 +3,10 @@
 ## Ingeniería en Ciencias de la Computación
 ***
 ### Jessica Borja
-### jborjac1@est.ups.edu.ec
-### [Perfil-Git](https://github.com/JBorja96)
+
 <div align="center">
+ <P>jborjac1@est.ups.edu.ec
+ <P>[Perfil-Git](https://github.com/JBorja96) <br>
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Autores/foto_jessy.jpeg"
      alt="Foto_Jessy_Borja"
      width="200" height="250" />
