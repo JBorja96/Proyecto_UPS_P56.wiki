@@ -11,7 +11,7 @@
 ***
 
 <div align="center">
-<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Licencia/licencia.png"
+<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Licencia/licencia_1.png"
      alt="Licencia_Mit"
      width="600" height="650" />
 </div>
