@@ -3,7 +3,7 @@
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Licencia/logo_mit.png"
      alt="Logo_Mit"
-     width="100" height="150" />
+     width="200" height="150" />
 
 </div>
 
@@ -13,5 +13,5 @@
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Licencia/licencia.png"
      alt="Licencia_Mit"
-     width="500" height="650" />
+     width="600" height="650" />
 </div>
