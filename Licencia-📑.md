@@ -1,6 +1,7 @@
 # Licencia MIT
 ***
 
+https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Licencia/licencia.png
 
 Se origina en el Instituto Tecnológico de Massachusetts (MIT, Massachusetts Institute of Technology)
 
