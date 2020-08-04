@@ -1,4 +1,12 @@
 ***
+<div align="center">
+<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Licencia/UPS.png"
+     alt="Logo_Mit"
+     width="200" height="150" />
+
+</div>
+
+***
 # Bienvenidos a la Wiki del Proyecto Integrador de 5to Semestre
 ***
 ## Introducción
