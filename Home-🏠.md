@@ -13,3 +13,10 @@
 La pagina web tiene acceso a la base de datos sobre el comercio con entrega a domicilio de España.
 La Web es accesible desde cualquier navegador por Internet y tiene información referente a los indicadores que maneja el sistema y gráficas básicas de los reportes.
 ***
+
+# Indice General
+
+[¿Como utilizar la Web?](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Colaboradores-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93)
+[Colaboradores](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Colaboradores-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93)
+
+
