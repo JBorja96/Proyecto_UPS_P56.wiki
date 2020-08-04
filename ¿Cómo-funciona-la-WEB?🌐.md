@@ -4,6 +4,9 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 ***
 ## Módulo Seguridad
 Este módulo permite la administración de usuarios. Además, se guarda el registro de las actividades de los usuarios realizadas en la base de datos mediante auditoria. Existen tres tipos de usuarios: invitado quien no necesita registrarse para acceder a la información pública del portal, administrador quien tiene acceso al módulo de seguridad y usuario registrado que puede visualizar reportes especializados en el módulo de reportes.
+
+A continuación se muestran las funciones que conforma el modulo de seguridad , según el tipo de usuario que se encuentre conectado:
+
 ***
 ## Módulo Reportes
 Este módulo consiste en la creación y publicación de reportes avanzados, cuya fuente de información es la base de datos multidimensional, el usuario ingresará o seleccionará los criterios de búsqueda para generar el reporte. Los tipos de reportes se encuentran en tipo texto, gráfico de barras y gráficas de pastel.
