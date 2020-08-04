@@ -16,10 +16,10 @@ La Web es accesible desde cualquier navegador por Internet y tiene información 
 
 # Indice General
 
-[1.¿Como funciona la Web?](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Colaboradores-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93)
+[1. ¿Como funciona la Web?](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/%C2%BFC%C3%B3mo-funciona-la-WEB%3F%F0%9F%8C%90)
 
-[2.Colaboradores](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Colaboradores-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93)
+[2. Colaboradores](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Colaboradores-%F0%9F%91%A8%E2%80%8D%F0%9F%8E%93)
 
-[3.Licencia](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Licencia-%F0%9F%93%91)
+[3. Licencia](https://github.com/JBorja96/Proyecto_UPS_P56/wiki/Licencia-%F0%9F%93%91)
 
 
