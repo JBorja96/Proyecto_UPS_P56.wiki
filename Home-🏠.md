@@ -1,5 +1,5 @@
 ***
-# Bienvenidos al Proyecto de 5to Semestre
+# Bienvenidos a la Wiki del Proyecto Integrador de 5to Semestre
 ***
 ## Introducción
 La pagina web tiene acceso a la base de datos sobre el comercio con entrega a domicilio de España.
