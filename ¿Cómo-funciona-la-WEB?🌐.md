@@ -7,7 +7,7 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/invitado.png"
      alt="invitado"
-     width="700" height="350" />
+     width="800" height="400" />
 </div>
 
 
@@ -17,7 +17,7 @@ Este módulo permite la administración de usuarios. Además, se guarda el regis
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/seguridad.png"
      alt="seguridad"
-     width="700" height="350" />
+     width="800" height="400" />
 </div>
 
 
@@ -28,7 +28,7 @@ Este módulo consiste en la creación y publicación de reportes avanzados, cuya
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/reportes.png"
      alt="seguridad"
-     width="700" height="350" />
+     width="800" height="400" />
 </div>
 
 El usuario registrad puede visualizar reportes especializados:
@@ -36,13 +36,13 @@ El usuario registrad puede visualizar reportes especializados:
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/reporte_1.png"
      alt="seguridad"
-     width="700" height="350" />
+     width="800" height="400" />
 </div>
 
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/reporte_2.png"
      alt="seguridad"
-     width="700" height="350" />
+     width="800" height="400" />
 </div>
 
 ***
