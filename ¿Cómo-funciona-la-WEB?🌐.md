@@ -1,6 +1,11 @@
 ***
+### La aplicación web cuenta con tres requerimientos funcionales que son:
+***
 ## Módulo Invitado
 Este módulo se accede sin necesidad de autenticación. Muestra información básica de la aplicación para visitantes. Contiene un resumen de los indicadores que maneja el sistema y gráficas básicas. Los visitantes en esta parte no pueden aplicar filtros ni generar reportes. También muestra información sobre los autores del sistema y los enlaces al repositorio de software.
+
+
+https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/invitado.png
 ***
 ## Módulo Seguridad
 Este módulo permite la administración de usuarios. Además, se guarda el registro de las actividades de los usuarios realizadas en la base de datos mediante auditoria. Existen tres tipos de usuarios: invitado quien no necesita registrarse para acceder a la información pública del portal, administrador quien tiene acceso al módulo de seguridad y usuario registrado que puede visualizar reportes especializados en el módulo de reportes.
