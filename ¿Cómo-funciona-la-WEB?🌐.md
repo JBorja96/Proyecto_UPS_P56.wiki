@@ -20,7 +20,7 @@ Este módulo permite la administración de usuarios. Además, se guarda el regis
      width="800" height="400" />
 </div>
 
-El administrados puede acceder a la auditoria de los usuarios:
+El administrador puede acceder a la auditoria de los usuarios:
 
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/auditoria.png"
