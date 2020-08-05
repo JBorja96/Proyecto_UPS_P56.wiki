@@ -31,7 +31,7 @@ Este módulo consiste en la creación y publicación de reportes avanzados, cuya
      width="800" height="400" />
 </div>
 
-El usuario registrad puede visualizar reportes especializados:
+El usuario registrado puede visualizar reportes especializados:
 
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/reporte_1.png"
