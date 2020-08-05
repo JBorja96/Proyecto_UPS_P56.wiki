@@ -7,7 +7,7 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/invitado.png"
      alt="invitado"
-     width="600" height="350" />
+     width="700" height="350" />
 </div>
 
 
