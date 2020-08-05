@@ -13,9 +13,13 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 
 ***
 ## Módulo Seguridad
-Este módulo permite la administración de usuarios. Además, se guarda el registro de las actividades de los usuarios realizadas en la base de datos mediante auditoria. Existen tres tipos de usuarios: invitado quien no necesita registrarse para acceder a la información pública del portal, administrador quien tiene acceso al módulo de seguridad y usuario registrado que puede visualizar reportes especializados en el módulo de reportes.
+Este módulo permite la administración de usuarios. Además, se guarda el registro de las actividades de los usuarios realizadas en la base de datos mediante auditoria. 
+<div align="center">
+<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/seguridad.png"
+     alt="seguridad"
+     width="700" height="350" />
+</div>
 
-A continuación se muestran las funciones que conforma el modulo de seguridad , según el tipo de usuario que se encuentre conectado:
 
 ***
 ## Módulo Reportes
