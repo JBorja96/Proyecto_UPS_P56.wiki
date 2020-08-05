@@ -24,4 +24,25 @@ Este módulo permite la administración de usuarios. Además, se guarda el regis
 ***
 ## Módulo Reportes
 Este módulo consiste en la creación y publicación de reportes avanzados, cuya fuente de información es la base de datos multidimensional, el usuario ingresará o seleccionará los criterios de búsqueda para generar el reporte. Los tipos de reportes se encuentran en tipo texto, gráfico de barras y gráficas de pastel.
+
+<div align="center">
+<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/reportes.png"
+     alt="seguridad"
+     width="700" height="350" />
+</div>
+
+El usuario registrad puede visualizar reportes especializados:
+
+<div align="center">
+<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/reporte_1.png"
+     alt="seguridad"
+     width="700" height="350" />
+</div>
+
+<div align="center">
+<img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/reporte_2.png"
+     alt="seguridad"
+     width="700" height="350" />
+</div>
+
 ***
