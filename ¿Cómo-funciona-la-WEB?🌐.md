@@ -6,8 +6,8 @@ Este módulo se accede sin necesidad de autenticación. Muestra información bá
 
 <div align="center">
 <img src="https://github.com/JBorja96/Proyecto_UPS_P56/blob/master/Imagenes_Wiki/invitado.png"
-     alt="Logo_Mit"
-     width="350" height="250" />
+     alt="invitado"
+     width="500" height="350" />
 </div>
 
 
